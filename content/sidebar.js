@@ -2,9 +2,9 @@
 
 const sidebarData = {
     songOfWeek: {
-        dateRange: "Nov 2 - Nov 8",
-        title: "It's A Sin - Pet Shop Boys",
-        youtubeId: "dRHetRTOD1Q",
+        dateRange: "Nov 9 - Nov 15",
+        title: "Can I Call You Rose - Thee Sacred Souls",
+        youtubeId: "zF3PKGftlj4",
         playlistLink: "https://youtube.com/playlist?list=PLJw14LNEtZV16eHchf7bT0-V377BwJYm5&si=zArQEk5qjaQOylYG"
     },
     
