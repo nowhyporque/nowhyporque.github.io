@@ -2,9 +2,9 @@
 
 const sidebarData = {
     songOfWeek: {
-        dateRange: "Nov 9 - Nov 15",
-        title: "Can I Call You Rose - Thee Sacred Souls",
-        youtubeId: "zF3PKGftlj4",
+        dateRange: "Nov 16 - Nov 22",
+        title: "Total Eclipse of the Heart - Bonnie Tyler",
+        youtubeId: "lcOxhH8N3Bo",
         playlistLink: "https://youtube.com/playlist?list=PLJw14LNEtZV16eHchf7bT0-V377BwJYm5&si=zArQEk5qjaQOylYG"
     },
     
