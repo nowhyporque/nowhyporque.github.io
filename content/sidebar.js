@@ -1,10 +1,11 @@
+
 // Sidebar Data: Song of the Week, Reading Now, Current Focus
 
 const sidebarData = {
     songOfWeek: {
-        dateRange: "Nov 23 - Nov 29",
-        title: "All The Same - The Voidz",
-        youtubeId: "QxWGS8yhKR8",
+        dateRange: "Nov 30 - Dec 6",
+        title: "A Certain Romance - Arctic Monkeys",
+        youtubeId: "VPmLadF3ydI",
         playlistLink: "https://youtube.com/playlist?list=PLJw14LNEtZV16eHchf7bT0-V377BwJYm5&si=zArQEk5qjaQOylYG"
     },
     
