@@ -1,11 +1,10 @@
-
 // Sidebar Data: Song of the Week, Reading Now, Current Focus
 
 const sidebarData = {
     songOfWeek: {
-        dateRange: "Nov 30 - Dec 6",
-        title: "A Certain Romance - Arctic Monkeys",
-        youtubeId: "VPmLadF3ydI",
+        dateRange: "Dec 7 - Dec 13",
+        title: "Pink Ocean - The Voidz",
+        youtubeId: "F3qS-9jt9go",
         playlistLink: "https://youtube.com/playlist?list=PLJw14LNEtZV16eHchf7bT0-V377BwJYm5&si=zArQEk5qjaQOylYG"
     },
     
